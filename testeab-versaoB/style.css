@@ -1,0 +1,229 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+header {
+    background-color: #1a1a1a;
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+    margin-bottom: 2rem;
+}
+
+header h1 span {
+    color: #e74c3c;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.category {
+    margin-bottom: 50px;
+}
+
+.category h2 {
+    margin-bottom: 20px;
+    border-left: 5px solid #e74c3c;
+    padding-left: 15px;
+}
+
+/* === VERSÃO B: Seção esportivos destacada === */
+.category-sport-highlight {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2c2c2c 100%);
+    border-radius: 16px;
+    padding: 30px 25px 40px;
+    margin-bottom: 50px;
+}
+
+.sport-section-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 8px;
+}
+
+.category-sport-highlight h2 {
+    color: white;
+    border-left: 5px solid #e74c3c;
+    padding-left: 15px;
+    margin-bottom: 0;
+}
+
+.badge-destaque {
+    background: #e74c3c;
+    color: white;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 4px 12px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.sport-subtitulo {
+    color: #aaa;
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+    padding-left: 20px;
+}
+
+/* Carrossel */
+.carousel-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.carousel {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    gap: 20px;
+    padding: 10px;
+}
+
+.card {
+    min-width: 300px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    padding-bottom: 20px;
+    overflow: hidden;
+    position: relative;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 15px 0 10px;
+}
+
+.card p {
+    font-size: 0.9rem;
+    color: #666;
+    padding: 0 15px;
+    margin-bottom: 15px;
+}
+
+.btn-rent {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-rent:hover {
+    background-color: #c0392b;
+}
+
+/* === VERSÃO B: Elementos novos nos cards esportivos === */
+
+.badge-urgencia {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: rgba(231, 76, 60, 0.92);
+    color: white;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 6px;
+    z-index: 5;
+}
+
+.card-preco {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 10px;
+    margin: 0 15px 10px;
+}
+
+.preco-de {
+    font-size: 0.85rem;
+    color: #aaa;
+    text-decoration: line-through;
+}
+
+.preco-de small {
+    font-size: 0.75rem;
+}
+
+.preco-por {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #e74c3c;
+}
+
+.preco-por small {
+    font-size: 0.8rem;
+    font-weight: normal;
+    color: #555;
+}
+
+.estrelas {
+    font-size: 0.9rem;
+    color: #f39c12;
+    margin-bottom: 15px;
+}
+
+.estrelas span {
+    color: #888;
+    font-size: 0.8rem;
+}
+
+.btn-sport {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    padding: 12px 20px;
+    font-size: 0.95rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(231, 76, 60, 0.4);
+    transition: all 0.3s;
+    width: calc(100% - 40px);
+}
+
+.btn-sport:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(231, 76, 60, 0.55);
+    background: linear-gradient(135deg, #c0392b, #a93226);
+}
+
+/* Botões de Navegação */
+.prev, .next {
+    position: absolute;
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    z-index: 10;
+    border-radius: 50%;
+    font-size: 18px;
+}
+
+.prev { left: 5px; }
+.next { right: 5px; }
+
+.prev:hover, .next:hover {
+    background: #e74c3c;
+}
